@@ -1,0 +1,136 @@
+:root{
+    --colorebody: rgb(6, 0, 48);
+    --coloretesto:  white;
+    --coloresfondo: black;
+    --colorelogobase: red;
+    --colorelogoanimato: rgb(132, 13, 132);
+    --coloreanimazioni: rgb(227, 37, 37);
+    --colorebottone: yellow;
+}
+
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    border: solid;
+    border-color: var(--colorebody);
+}
+td{
+    border-color: var(--coloretesto);
+    border: solid;
+    text-align: center;
+}
+.numtab{
+    padding: 0 10px 0 10px;
+}
+
+body{
+    color:var(--coloretesto);
+    font-family: "Comic Sans MS", cursive;
+    background-color: var(--colorebody);
+}
+main{
+    background-color:var(--coloresfondo);
+    color: var(--coloretesto);
+    margin: 0 2.5%;
+    padding: 2.5%;
+}
+
+.logo{
+    width:10%;
+    border-radius: 50%;
+    transition: box-shadow 0.5s;
+    box-shadow: 0 0 5px var(--colorelogobase);
+}
+.logo:hover{
+    box-shadow: 0 0 10px var(--colorelogoanimato);
+}
+.nome-sito{
+    width:10%;
+    border-radius: 50%;
+    transition: text-shadow 0.5s;
+    
+}
+name:hover{
+    text-shadow: 0 0 20px var(--colorelogoanimato);
+    
+}
+.navbar{
+    position: sticky;
+    top: 0;
+}
+
+.floatimage{
+    border: solid;
+    border-color: black;
+    border-width: 1px;
+    float: left;
+}
+.foto{
+    width:100%;
+    border-radius: 10%;
+    transition: box-shadow 0.4s, transform 0.3s;
+}
+.foto:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 2vw var(--coloreanimazioni);
+}
+#contenitore {
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.schede {
+  flex: 1;
+  min-width: 0;
+  margin: 2.5%;
+  padding: 2.5%;
+  background-color: var(--colorebody);
+}
+
+@media (max-width: 800px) {
+  #contenitore {
+    flex-direction: column;
+  }
+}
+#gdt{
+    display:flex;
+    flex-wrap:wrap;
+}
+#gdt .schede{
+    flex: 1 1 200px;
+    margin: 1.5%;
+    padding: 1.5%;
+    border-radius: 20%;
+    display: flex;
+    align-items: center;
+}
+
+#bigbottone {
+    text-align: center;
+    margin: 10%;
+    padding: 5% 10%;
+    border: none;
+    border-radius: 100%;
+    background-color: var(--colorebody);
+    color: var(--colorebottone);
+    cursor: pointer;
+}
+.navbar .container-fluid {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 350px) {
+    .navbar{
+        position: relative;
+    }
+    .navbar .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+#io{
+    width:30%;
+    margin: 0% 35%;
+}
