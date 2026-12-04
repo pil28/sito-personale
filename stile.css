@@ -36,11 +36,18 @@ main{
     padding: 2.5%;
 }
 
+@keyframes prova {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+
 .logo{
     width:10%;
     border-radius: 50%;
     transition: box-shadow 0.5s;
     box-shadow: 0 0 5px var(--colorelogobase);
+    animation: prova 6s linear infinite;
 }
 .logo:hover{
     box-shadow: 0 0 10px var(--colorelogoanimato);
@@ -132,5 +139,10 @@ name:hover{
 }
 #io{
     width:30%;
-    margin: 0% 35%;
+    margin: 5% 0%;
+    animation: cammina 4s linear infinite;
+}
+@keyframes cammina{
+    0%, 100%   {transform: translateX(0);}
+    50%      {transform: translateX(90%);}
 }
