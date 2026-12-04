@@ -26,7 +26,7 @@ td{
 
 body{
     color:var(--coloretesto);
-    font-family: "Lora", serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     background-color: var(--colorebody);
 }
 main{
