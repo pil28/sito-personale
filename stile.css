@@ -139,7 +139,7 @@ name:hover{
 }
 #io{
     width:30%;
-    margin: 5% 0%;
+    margin: 5% 25%;
     animation: cammina 4s linear infinite;
 }
 @keyframes cammina{
